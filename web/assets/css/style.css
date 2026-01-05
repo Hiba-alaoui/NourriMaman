@@ -1,0 +1,87 @@
+:root {
+    --sage-green: #7FB77E;
+    --sage-green-dark: #5A8F59;
+    --beige-light: #F6F2EE;
+    --text-dark: #333333;
+    --white: #FFFFFF;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: var(--beige-light);
+    color: var(--text-dark);
+    margin: 0;
+    padding: 0;
+}
+
+.mn-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.mn-header {
+    background-color: var(--white);
+    padding: 20px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.mn-logo {
+    color: var(--sage-green);
+    font-size: 24px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.mn-btn-primary {
+    background-color: var(--sage-green);
+    color: var(--white);
+    border: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s;
+}
+
+.mn-btn-primary:hover {
+    background-color: var(--sage-green-dark);
+}
+
+.mn-card-food {
+    background-color: var(--white);
+    border-radius: 12px;
+    padding: 16px;
+    margin: 10px 0;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+    display: flex;
+    align-items: center;
+}
+
+.mn-card-food img {
+    width: 80px;
+    height: 80px;
+    border-radius: 8px;
+    object-fit: cover;
+    margin-right: 16px;
+}
+
+.mn-badge {
+    display: inline-block;
+    padding: 4px 8px;
+    border-radius: 4px;
+    font-size: 12px;
+    font-weight: bold;
+    color: var(--white);
+}
+
+.mn-badge-recommended {
+    background-color: var(--sage-green);
+}
+
+.mn-badge-avoid {
+    background-color: #B00020;
+}

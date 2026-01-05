@@ -1,0 +1,40 @@
+<resources>
+    <string name="app_name">MamaNourish</string>
+    
+    <!-- Auth -->
+    <string name="login_title">Bienvenue Maman</string>
+    <string name="email_hint">Email</string>
+    <string name="password_hint">Mot de passe</string>
+    <string name="name_hint">Nom complet</string>
+    <string name="phone_hint">Téléphone</string>
+    <string name="login_button">Se connecter</string>
+    <string name="register_button">S\'inscrire</string>
+    <string name="no_account">Pas encore de compte ? S\'inscrire</string>
+    <string name="has_account">Déjà un compte ? Se connecter</string>
+    
+    <!-- Home -->
+    <string name="home_greeting">Bonjour, %1$s</string>
+    <string name="last_meal_label">Dernier repas</string>
+    <string name="add_meal_button">Ajouter un repas</string>
+    <string name="recommended_foods_title">Suggestions pour vous</string>
+    <string name="see_all">Voir tout</string>
+    
+    <!-- Foods -->
+    <string name="food_list_title">Recommandations</string>
+    <string name="search_hint">Rechercher un aliment...</string>
+    <string name="filter_halal">Halal</string>
+    <string name="filter_kosher">Casher</string>
+    <string name="recommended_badge">Recommandé</string>
+    <string name="avoid_badge">À éviter</string>
+    
+    <!-- Meal Add -->
+    <string name="add_meal_title">Nouveau Repas</string>
+    <string name="quantity_hint">Quantité (grammes)</string>
+    <string name="custom_food_hint">Nom de l\'aliment (si non listé)</string>
+    <string name="save_meal">Enregistrer</string>
+    
+    <!-- Navigation -->
+    <string name="nav_home">Accueil</string>
+    <string name="nav_foods">Recommandations</string>
+    <string name="nav_profile">Profil</string>
+</resources>

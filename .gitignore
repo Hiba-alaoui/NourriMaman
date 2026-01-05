@@ -1,0 +1,46 @@
+# Android
+.gradle/
+.idea/
+build/
+local.properties
+*.iml
+*.log
+captures/
+.externalNativeBuild/
+.cxx/
+*.apk
+*.ap_
+
+# Laravel (Backend)
+backend/vendor/
+backend/node_modules/
+backend/public/storage
+backend/storage/*.key
+backend/.env
+backend/.env.backup
+backend/.env.production
+backend/.phpunit.result.cache
+backend/Homestead.json
+backend/Homestead.yaml
+backend/npm-debug.log
+backend/yarn-error.log
+backend/storage/logs/*.log
+backend/storage/framework/cache/data/*
+backend/storage/framework/sessions/*
+backend/storage/framework/testing/*
+backend/storage/framework/views/*
+backend/storage/framework/cache/*
+
+# Web (Frontend)
+web/node_modules/
+web/dist/
+web/build/
+web/.env
+web/.env.local
+web/.ds_store
+web/npm-debug.log
+web/yarn-error.log
+
+# General
+.DS_Store
+Thumbs.db

@@ -1,0 +1,174 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:background="@color/white">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="24dp">
+
+        <TextView
+            android:id="@+id/tvSkip"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Passer"
+            android:fontFamily="@font/outfit_medium"
+            android:textSize="16sp"
+            android:textColor="@color/text_light_grey"
+            android:padding="8dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="parent"/>
+
+        <TextView
+            android:id="@+id/tvTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="32dp"
+            android:text="Vos préférences"
+            android:fontFamily="@font/outfit_bold"
+            android:textSize="24sp"
+            android:textColor="@color/dark_green"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/tvSkip"/>
+
+        <TextView
+            android:id="@+id/tvDescription"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="Sélectionnez vos préférences alimentaires"
+            android:fontFamily="@font/outfit_regular"
+            android:textSize="16sp"
+            android:textColor="@color/text_light_grey"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/tvTitle"/>
+
+        <com.google.android.material.chip.ChipGroup
+            android:id="@+id/chipGroupPreferences"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            app:singleSelection="false"
+            app:layout_constraintTop_toBottomOf="@+id/tvDescription">
+
+            <com.google.android.material.chip.Chip
+                android:id="@+id/chipVegetarian"
+                style="@style/Widget.MaterialComponents.Chip.Filter"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Végétarien"
+                android:textColor="@color/dark_green"
+                app:chipBackgroundColor="@color/sage_green_light"/>
+
+            <com.google.android.material.chip.Chip
+                android:id="@+id/chipHalal"
+                style="@style/Widget.MaterialComponents.Chip.Filter"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Halal"
+                android:textColor="@color/dark_green"
+                app:chipBackgroundColor="@color/sage_green_light"/>
+
+            <com.google.android.material.chip.Chip
+                android:id="@+id/chipOrganic"
+                style="@style/Widget.MaterialComponents.Chip.Filter"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Bio"
+                android:textColor="@color/dark_green"
+                app:chipBackgroundColor="@color/sage_green_light"/>
+
+        </com.google.android.material.chip.ChipGroup>
+
+        <TextView
+            android:id="@+id/tvPregnancyLabel"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="32dp"
+            android:text="Mois de grossesse"
+            android:fontFamily="@font/outfit_medium"
+            android:textSize="16sp"
+            android:textColor="@color/dark_green"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/chipGroupPreferences"/>
+
+        <TextView
+            android:id="@+id/tvPregnancyMonthValue"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="1er mois"
+            android:fontFamily="@font/outfit_bold"
+            android:textSize="20sp"
+            android:textColor="@color/sage_green"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/tvPregnancyLabel"/>
+
+        <com.google.android.material.slider.Slider
+            android:id="@+id/sliderPregnancyMonth"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:valueFrom="1.0"
+            android:valueTo="9.0"
+            android:stepSize="1.0"
+            android:value="1.0"
+            app:thumbColor="@color/sage_green"
+            app:trackColorActive="@color/sage_green"
+            app:trackColorInactive="@color/sage_green_light"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/tvPregnancyMonthValue"/>
+
+        <LinearLayout
+            android:id="@+id/llIndicators"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="32dp"
+            android:orientation="horizontal"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/sliderPregnancyMonth">
+
+            <View
+                android:id="@+id/indicator1"
+                android:layout_width="8dp"
+                android:layout_height="8dp"
+                android:layout_marginEnd="8dp"
+                android:background="@drawable/bg_indicator_inactive"/>
+
+            <View
+                android:id="@+id/indicator2"
+                android:layout_width="8dp"
+                android:layout_height="8dp"
+                android:layout_marginEnd="8dp"
+                android:background="@drawable/bg_indicator_inactive"/>
+
+            <View
+                android:id="@+id/indicator3"
+                android:layout_width="32dp"
+                android:layout_height="8dp"
+                android:background="@drawable/bg_indicator_active"/>
+
+        </LinearLayout>
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnFinish"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:layout_marginTop="32dp"
+            android:text="Commencer"
+            android:fontFamily="@font/outfit_bold"
+            android:textSize="16sp"
+            app:cornerRadius="30dp"
+            android:backgroundTint="@color/sage_green"
+            app:layout_constraintTop_toBottomOf="@+id/llIndicators"/>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</ScrollView>
